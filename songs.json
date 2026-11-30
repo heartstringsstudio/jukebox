@@ -1,13 +1,22 @@
 [
   {
+    "title": "Don’t Hurry, Christmas Morning",
+    "occasion": "holiday",
+    "year": 2026,
+    "blurb": "A classic, traditional Christmas song to welcome in the season: the fire lit, the tree aglow, two cups of cocoa on the table, and one wish for the morning to take its time.",
+    "youtubeId": "LlUvXsGjIzU",
+    "artwork": "https://heartstringswv.com/assets/dont-hurry-christmas-morning-youtube.webp",
+    "featured": false,
+    "spotlight": true
+  },
+  {
     "title": "The Way You Made It",
     "occasion": "holiday",
     "year": 2026,
     "blurb": "A Thanksgiving song for everyone cooking without someone this year: the recipe card gone soft along the fold, the old apron, one extra plate set anyway, and the minute the oven opens and it’s still you.",
     "youtubeId": "JaRIMOaUTcE",
     "artwork": "https://heartstringswv.com/assets/the-way-you-made-it-youtube.webp",
-    "featured": false,
-    "spotlight": true
+    "featured": false
   },
   {
     "title": "The Ones Who Stayed",
