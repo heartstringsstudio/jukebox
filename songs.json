@@ -1,13 +1,22 @@
 [
   {
+    "title": "Sing It Like It’s Christmas",
+    "occasion": "holiday",
+    "year": 2026,
+    "blurb": "A big, bright Christmas song for turning the season all the way up: the tree lit, the piano going, and everybody you love singing it like it’s Christmas.",
+    "youtubeId": "wpfhbtTZAwU",
+    "artwork": "https://heartstringswv.com/assets/sing-it-like-its-christmas-youtube.webp",
+    "featured": false,
+    "spotlight": true
+  },
+  {
     "title": "Don’t Hurry, Christmas Morning",
     "occasion": "holiday",
     "year": 2026,
     "blurb": "A classic, traditional Christmas song to welcome in the season: the fire lit, the tree aglow, two cups of cocoa on the table, and one wish for the morning to take its time.",
     "youtubeId": "LlUvXsGjIzU",
     "artwork": "https://heartstringswv.com/assets/dont-hurry-christmas-morning-youtube.webp",
-    "featured": false,
-    "spotlight": true
+    "featured": false
   },
   {
     "title": "The Way You Made It",
