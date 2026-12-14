@@ -1,13 +1,22 @@
 [
   {
+    "title": "When I Said Yes",
+    "occasion": "holiday",
+    "year": 2026,
+    "blurb": "A Christmas song from young Mary’s side of the story: a girl scared of the gossip, of the unknown, of a husband who is still a stranger, and of everything a baby will bring. She is afraid, and she says yes anyway.",
+    "youtubeId": "WfZP6HJNLio",
+    "artwork": "https://heartstringswv.com/assets/when-i-said-yes-youtube.webp",
+    "featured": false,
+    "spotlight": true
+  },
+  {
     "title": "Sing It Like It’s Christmas",
     "occasion": "holiday",
     "year": 2026,
     "blurb": "A big, bright Christmas song for turning the season all the way up: the tree lit, the piano going, and everybody you love singing it like it’s Christmas.",
     "youtubeId": "wpfhbtTZAwU",
     "artwork": "https://heartstringswv.com/assets/sing-it-like-its-christmas-youtube.webp",
-    "featured": false,
-    "spotlight": true
+    "featured": false
   },
   {
     "title": "Don’t Hurry, Christmas Morning",
