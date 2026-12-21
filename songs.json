@@ -1,13 +1,22 @@
 [
   {
+    "title": "All of It Is Holy",
+    "occasion": "holiday",
+    "year": 2026,
+    "blurb": "A Christmas song for the whole messy, beautiful house: a plastic Santa on the porch rail, a one-armed shepherd on the shelf, a stocking hung for someone missing, and the baby in a borrowed barn who came down in the middle of it all. All of it is holy.",
+    "youtubeId": "_ac2GagSPEc",
+    "artwork": "https://heartstringswv.com/assets/all-of-it-is-holy-youtube.webp",
+    "featured": false,
+    "spotlight": true
+  },
+  {
     "title": "When I Said Yes",
     "occasion": "holiday",
     "year": 2026,
     "blurb": "A Christmas song from young Mary’s side of the story: a girl scared of the gossip, of the unknown, of a husband who is still a stranger, and of everything a baby will bring. She is afraid, and she says yes anyway.",
     "youtubeId": "WfZP6HJNLio",
     "artwork": "https://heartstringswv.com/assets/when-i-said-yes-youtube.webp",
-    "featured": false,
-    "spotlight": true
+    "featured": false
   },
   {
     "title": "Sing It Like It’s Christmas",
