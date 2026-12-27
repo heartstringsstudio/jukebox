@@ -34,13 +34,13 @@ Top to bottom, so no song shows up twice:
 Big cards play in place. Tracklist rows play in a **now-playing dock** pinned
 to the bottom of the screen, so the song keeps going while people scroll or
 change the filter. The dock has its own Close button and a small "Get one like
-this" link that opens a text to Tim (`sms:+13046771113`). Escape stops whatever is playing.
+this" link that opens Messenger. Escape stops whatever is playing.
 
 If a player hasn't loaded after 7 seconds, an "Open on YouTube" link appears
 under it and the player stays put. Offline, the card or dock shows the YouTube
 link instead.
 
-On phones the header's "Text Tim" button is hidden, so a pinned one
+On phones the header's "Message me" button is hidden, so a pinned one
 slides up once the hero is off screen. It steps aside over the closing section,
 the footer and while the dock is open.
 
@@ -51,16 +51,19 @@ you can see in GA4 how far down people actually play. Filter taps send
 reports, register them once as custom dimensions (Admin → Custom definitions,
 event scope).
 
-## Commission path (Text Tim first, Story Room second)
+## Commission path (Message me first)
 
-This page follows the main site's rule. Every commission button opens a text to
-Tim: `sms:+13046771113`, "Text Tim" in the header and "Text Tim about your song"
-in the hero, the closing section, the pinned phone button and the dock. The
-closing section adds "Text, call or email, whatever’s easiest. Tim answers
-himself, usually same day.", Call 304-677-1113 · Email Tim, and the Story Room
-as the quiet second option ("Rather write it out?"). Clicks send `sms_click` /
-`tel_click`, plus `cta_click` and `generate_lead`, each with a `method`
-(`sms`, `tel`, `email`, `storyroom`), the same as the main site.
+This page follows the main site's rule. Every commission button opens Messenger
+to the studio's Facebook Page, `https://m.me/61584734289007`: "Message me" in
+the header, "Message me about your song" in the hero, the closing section and the
+pinned phone button, and "Get one like this" in the dock. Under the hero and
+closing buttons sits "Or text me · call 304-677-1113". Email is in the footer.
+The Story Room is gone from this page; don't bring it back. All copy is first
+person singular ("I", "me"), never "we" and never "Tim" in the third person.
+
+One tap is one lead: it sends its channel event (`messenger_click`, `sms_click`
+or `tel_click`) plus a single `generate_lead` with `method` and
+`placement: jukebox`. Don't send `cta_click` beside it; that counted twice.
 
 ## The Control Panel (the easy way)
 
@@ -241,7 +244,7 @@ shows the occasion and blurb; the page no longer prints the year, but keep it
 in the file for the record. When you're ready to move it into the rotation,
 delete the `"spotlightOnly"` line.
 
-**Tip:** if the page ever shows "We couldn't load the jukebox," the last edit
+**Tip:** if the page ever shows "The jukebox didn't load," the last edit
 probably broke the JSON (usually a missing or extra comma). Paste the file into
 https://jsonlint.com to find the exact spot.
 
