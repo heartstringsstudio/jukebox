@@ -13,7 +13,7 @@ Top to bottom, so no song shows up twice:
 
 1. **This week's song** — one big card (`"spotlight": true`).
 2. **Start here** — three big cards: the first three `"featured": true` songs
-   in the file, not counting this week's. Aim for one memorial, one wedding and
+   in the file, not counting this week's. Each sits on its occasion's colour. Aim for one memorial, one wedding and
    one celebration of life. The row hides itself if nothing is featured.
 3. **The whole jukebox** — every other song on the page, as a compact
    tracklist grouped by occasion, with the filter pills on top. Each row has a
@@ -40,8 +40,7 @@ If a player hasn't loaded after 7 seconds, an "Open on YouTube" link appears
 under it and the player stays put. Offline, the card or dock shows the YouTube
 link instead.
 
-On phones the header's "Message me" button is hidden, so a pinned one
-slides up once the hero is off screen. It steps aside over the closing section,
+On phones a pinned "Message me" button slides up once the hero is off screen. It steps aside over the closing section,
 the footer and while the dock is open.
 
 **Analytics:** `song_play` now carries `placement` (`spotlight`, `start_here`
@@ -54,8 +53,7 @@ event scope).
 ## Commission path (Message me first)
 
 This page follows the main site's rule. Every commission button opens Messenger
-to the studio's Facebook Page, `https://m.me/61584734289007`: "Message me" in
-the header, "Message me about your song" in the hero, the closing section and the
+to the studio's Facebook Page, `https://m.me/61584734289007`: "Message me about your song" in the hero, the closing section and the
 pinned phone button, and "Get one like this" in the dock. Under the hero and
 closing buttons sits "Or text me · call 304-677-1113". Email is in the footer.
 The Story Room is gone from this page; don't bring it back. All copy is first
@@ -75,8 +73,7 @@ The control panel is a page in this same repo that gives you:
 - **Add a song** — a form. Paste the YouTube link and it pulls the ID out for
   you. No JSON, no commas to get wrong.
 - **Keep / ★ Featured / ♪ This Week's Song / Retire** — a tap each, on any song.
-  Featured and This Week wear the same two colours as their ribbons on the live
-  page, so the panel looks like what you're about to publish. The panel also
+  The panel also
   counts your featured songs and says so when you get past three — when
   everything is starred, nothing stands out.
   Starring a song keeps it automatically, so its Keep shows as a dashed gold
@@ -128,7 +125,7 @@ The control panel above does this for you. To do it by hand instead:
    - **youtubeId** is just the ID, not the full link. For
      `https://youtu.be/qdAYOA_1ok0` the ID is `qdAYOA_1ok0`.
    - **featured** — set `true` to make it one of the three big **Start here**
-     cards, with a ★ ribbon. Only the first three in the file make that row;
+     cards. Only the first three in the file make that row;
      any more sit in the tracklist like other songs. Featured songs never
      rotate out (see below).
    - **artwork** (optional) — a full URL to a 16:9 cover image. The card
@@ -204,7 +201,7 @@ care of itself.
 
 ## This Week's Song (the weekly spotlight)
 
-The "Just Released — This Week's Song" section at the top of the page shows
+The gold "New this week" section at the top of the page shows
 whichever song has `"spotlight": true` in `songs.json`. This is the song your
 Facebook posts point to.
 
@@ -250,36 +247,26 @@ https://jsonlint.com to find the exact spot.
 
 ## Keeping the look in step with the main site
 
-The jukebox has no stylesheet of its own to speak of — it borrows the main
-site's design system so the two pages read as one studio. That system is the
-warm walnut/amber one the main site was rebuilt onto in September 2026:
+The page wears the home page's "Somebody's Name" design (December 2026):
 
-- **Colour** — walnut ground `#271c16`, amber accent `#f0b86f`, and a cream
-  "listen" band `#eedfc6` holding cream photo-print cards `#fff3dc`.
-- **Type** — Libre Caslon Display for the big headings, DM Sans for body copy,
-  Georgia italic for the gold accented phrases inside a heading.
-- **Shape** — 3px corners, hard offset shadows instead of soft blurs, and the
-  amber button with the `0 6px 0` slab underneath it.
+- **Type** — Besley only, served from `fonts/`. Nothing under 16px.
+- **Colour** — oxblood `#64161b` at the top and bottom, gold `#f4b73f` for this
+  week's song and the main button, bone `#fbf5e8` under the list. No shadows,
+  rounded corners, ribbons or small capital labels.
+- **Its own touch: the selection keys** (A1, B2…). Each occasion has one colour
+  pair, taken from the home page, and wears it on its keys, its filter button
+  and its Start here card. They are the `.occ-…` lines at the top of the styles.
+- **Memorials go quiet.** Under that filter the list turns the memorial page's
+  dark green with lighter type. `/jukebox/#memorial` opens straight to it, which
+  is the address to use from memorial pages and posts. Any occasion works the
+  same way: `#wedding`, `#holiday`.
+- **Square covers** — `"square": true` in `songs.json` marks an older square
+  cover, so the page hides the black bars YouTube adds beside it. New 16:9
+  covers don't need it.
 
-The two ribbons have fixed colours, and the control panel's chips reuse them so
-the panel looks like what you're about to publish:
-
-| | Colour |
-| --- | --- |
-| ♪ This week's song | amber `#edb268` on dark ink |
-| ★ Featured | walnut `#774826` on cream |
-| Keep (control panel only) | bronze `#c49a66` on dark ink |
-
-The hero and closing backdrops load `assets/porch.webp` from the main site
-(same domain, different folder). If that file is ever renamed there, the
-jukebox falls back to a walnut gradient rather than breaking — but it's worth
-fixing the path when it happens.
-
-**If the main site gets restyled again, this page needs the same pass.** The
-tokens all live in the `:root` block at the top of `index.html`, with a
-matching set in `admin.html`. The control panel sits on the same dark walnut
-shell as the live page (and the Story Room), with the main site's header
-lockup — it has no cream band, since there are no photo-print cards on it.
+The control panel (`admin.html`) still wears the older walnut look. It works the
+same; its Featured and This Week colours no longer match a ribbon on the page,
+because the ribbons are gone.
 
 ## How to deploy (one-time setup)
 
@@ -300,14 +287,17 @@ Every commit to `main` after that redeploys automatically.
 | `index.html` | The whole site — layout, styles, and player logic |
 | `songs.json` | The song list (the only file you edit day-to-day) |
 | `admin.html` | The control panel — add songs and set Keep/Retire without touching JSON |
-| `logo.png` | The studio mark in the page header, copied from the main site |
-| `favicon.png` | Browser-tab icon, copied from the main site |
+| `logo.png` | Browser-tab icon here and the mark in the control panel, copied from the main site |
+| `tim-face.webp` | The small portrait at the top, copied from the main site |
+| `fonts/` | Besley and its licence, copied from the main site |
+| `favicon.png` | Phone home-screen icon, copied from the main site |
 | `share-card.jpg` | The 1200×630 card a shared jukebox link renders (`og:image`) |
-| `tools/build-share-card.py` | Rebuilds `share-card.jpg` from the studio master mark |
+| `tools/build-share-card.cjs` | Redraws `share-card.jpg` in the page's typeface, colours and keys |
 
 `logo.png` and `favicon.png` are straight copies of the main site's
 `assets/logo.png` and `favicon.png` — copy them again rather than re-cutting
 here, so all three sites frame the mark identically, and bump the `?v=` on every
-logo URL in `index.html` and `admin.html` in the same commit. `share-card.jpg`
-carries the mark too: rebuild it with the tool whenever the mark changes, and
-bump its `?v=` so Facebook and iMessage fetch it again.
+logo URL in `index.html` and `admin.html` in the same commit.
+
+`share-card.jpg` doesn't carry the mark. After redrawing it, bump its `?v=` in
+the head of `index.html` and run the page through Facebook's Sharing Debugger.
