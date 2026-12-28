@@ -1,13 +1,22 @@
 [
   {
+    "title": "The Love Stays Up",
+    "occasion": "holiday",
+    "year": 2026,
+    "blurb": "A joyful gospel song for the day Christmas gets packed away: pine in the carpet, one last gingerbread man, a little shepherd still looking for his sheep. The tree comes down, but the baby in the manger came to stay, and the love stays up.",
+    "youtubeId": "Ko46Tjarv2w",
+    "artwork": "https://heartstringswv.com/assets/the-love-stays-up-youtube.webp",
+    "featured": false,
+    "spotlight": true
+  },
+  {
     "title": "All of It Is Holy",
     "occasion": "holiday",
     "year": 2026,
     "blurb": "A Christmas song for the whole messy, beautiful house: a plastic Santa on the porch rail, a one-armed shepherd on the shelf, a stocking hung for someone missing, and the baby in a borrowed barn who came down in the middle of it all. All of it is holy.",
     "youtubeId": "_ac2GagSPEc",
     "artwork": "https://heartstringswv.com/assets/all-of-it-is-holy-youtube.webp",
-    "featured": false,
-    "spotlight": true
+    "featured": false
   },
   {
     "title": "When I Said Yes",
