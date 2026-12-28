@@ -292,11 +292,12 @@ Every commit to `main` after that redeploys automatically.
 | `fonts/` | Besley and its licence, copied from the main site |
 | `favicon.png` | Phone home-screen icon, copied from the main site |
 | `share-card.jpg` | The 1200×630 card a shared jukebox link renders (`og:image`) |
-| `tools/build-share-card.py` | Rebuilds `share-card.jpg` from the studio master mark |
+| `tools/build-share-card.cjs` | Redraws `share-card.jpg` in the page's typeface, colours and keys |
 
 `logo.png` and `favicon.png` are straight copies of the main site's
 `assets/logo.png` and `favicon.png` — copy them again rather than re-cutting
 here, so all three sites frame the mark identically, and bump the `?v=` on every
-logo URL in `index.html` and `admin.html` in the same commit. `share-card.jpg`
-carries the mark too: rebuild it with the tool whenever the mark changes, and
-bump its `?v=` so Facebook and iMessage fetch it again.
+logo URL in `index.html` and `admin.html` in the same commit.
+
+`share-card.jpg` doesn't carry the mark. After redrawing it, bump its `?v=` in
+the head of `index.html` and run the page through Facebook's Sharing Debugger.
